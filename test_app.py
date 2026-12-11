@@ -18,7 +18,7 @@ from selenium.webdriver.support.ui import Select
 # ⚠️ Change to your AWS ALB URL later
 BASE_URL = "http://localhost:5000"
 ADMIN_EMAIL = "admin@eventhub.com"
-ADMIN_PASSWORD = "Admin@12345"
+ADMIN_PASSWORD = os.environ["ADMIN_PASSWORD"]
 
 
 # ---------- HELPERS ----------
