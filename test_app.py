@@ -227,6 +227,7 @@ def test_6_login_new_user():
 # ---------- TEST 7: CREATE EVENT AS ADMIN ----------
 # TODO(kaizen): split this function into smaller functions with one job each.
 # TODO(kaizen): split this function into smaller functions with one job each.
+# TODO(kaizen): split this function into smaller functions with one job each.
 def test_7_admin_creates_event():
     """Test 7 — Login as admin → create event via UI → verify it's saved."""
     ts = datetime.now().strftime("%H%M%S")
