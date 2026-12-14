@@ -139,7 +139,7 @@ def test_4_admin_login_and_navigate():
 def test_5_register_new_user():
     """Test 5 — Register a new user via the form, verify success + redirect."""
     new_email = unique_email("seleniumuser")
-    new_password = "TestPass123"
+    new_password = os.environ["NEW_PASSWORD"]
     new_name = "Selenium Test User"
 
     print(f"   → Registering: {new_email}")
